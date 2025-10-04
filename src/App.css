@@ -1,0 +1,41 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Roboto', sans-serif;
+  background-color: #f5f5f5;
+}
+.app-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+  padding: 40px;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+
+.app-card {
+  flex: 1;
+  max-width: 400px;
+}
+
+.app-task {
+  flex: 2;
+  max-width: 800px;
+}
+
+@media (max-width: 900px) {
+  .app-wrapper {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+  }
+
+  .app-card,
+  .app-task {
+    max-width: 100%;
+  }
+}
